@@ -29,7 +29,7 @@ def main() -> None:
                           f"{li.name} [{li.quantity_label}]")
             a.close()
         return
-    print(json.dumps(run_pipeline(only=args.platform, queries=args.query, max_pages=args.pages), indent=2,
+    print(json.dumps(run_pipeline(only=args.platform, queries=args.query, max_pages=args.pages, wait=True), indent=2,
                      default=str))
 
 

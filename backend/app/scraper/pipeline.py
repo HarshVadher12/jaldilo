@@ -172,8 +172,10 @@ def run_platform(db: Session, adapter: PlatformAdapter, queries: list[str], max_
 
 
 def run_pipeline(only: list[str] | None = None, queries: list[str] | None = None, max_pages: int = 3,
-                 session_factory=SessionLocal, adapter_names: list[str] | None = None) -> list[dict]:
-    if not _run_lock.acquire(blocking=False):
+                 session_factory=SessionLocal, adapter_names: list[str] | None = None,
+                 wait: bool = False) -> list[dict]:
+    # Scheduler/manual triggers skip if a run is in progress; seed/CLI pass wait=True.
+    if not _run_lock.acquire(blocking=wait, timeout=120 if wait else -1):
         log.info("pipeline already running; skipping this trigger")
         return []
     try:

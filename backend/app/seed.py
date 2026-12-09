@@ -113,7 +113,9 @@ def run() -> None:
     db.commit()
 
     # Prices: run the real pipeline with the mock adapters
-    results = run_pipeline(adapter_names=["mock"])
+    results = run_pipeline(adapter_names=["mock"], wait=True)
+    if not results:
+        raise RuntimeError("Price refresh did not run (pipeline busy) – seed aborted")
     for r in results:
         print(f"  price refresh {r['platform']:10} {r['status']:7} listings={r['listings']} "
               f"updated={r['updated']} new_products={r['created']}")

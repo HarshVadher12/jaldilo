@@ -27,7 +27,7 @@ def money(x) -> Decimal:
 
 
 def _order_number(prefix: str = "QK") -> str:
-    return f"{prefix}-{datetime.now(timezone.utc):%y%m%d}-{secrets.token_hex(3).upper()}"
+    return f"{prefix}-{datetime.now(timezone.utc):%y%m%d}-{secrets.token_hex(4).upper()}"
 
 
 # Which transitions a vendor may make. Anything else is rejected with 409.
