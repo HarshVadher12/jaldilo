@@ -28,7 +28,7 @@ async def lifespan(_: FastAPI):
 
 
 app = FastAPI(
-    title="QuickKart API",
+    title="JaldiLo API",
     description="Quick-commerce price comparison + multi-vendor marketplace",
     version="1.0.0",
     lifespan=lifespan,
@@ -49,7 +49,7 @@ for r in (auth.router, compare.router, catalog.router, orders.router, vendor.rou
 @app.exception_handler(IntegrityError)
 async def integrity_error(_: Request, exc: IntegrityError):
     # DB constraint hit (duplicate, FK, CHECK). Don't leak SQL to the client.
-    logging.getLogger("quickkart").warning("IntegrityError: %s", exc.orig)
+    logging.getLogger("jaldilo").warning("IntegrityError: %s", exc.orig)
     return JSONResponse(status_code=409, content={"detail": "Request conflicts with existing data"})
 
 

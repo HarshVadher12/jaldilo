@@ -11,7 +11,7 @@ from apscheduler.schedulers.background import BackgroundScheduler
 from ..config import get_settings
 from .pipeline import run_pipeline
 
-log = logging.getLogger("quickkart.scheduler")
+log = logging.getLogger("jaldilo.scheduler")
 _scheduler: BackgroundScheduler | None = None
 
 

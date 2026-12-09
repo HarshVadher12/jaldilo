@@ -11,7 +11,7 @@ from .pipeline import build_adapters, run_pipeline
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="QuickKart price refresh")
+    ap = argparse.ArgumentParser(description="JaldiLo price refresh")
     ap.add_argument("--platform", action="append", help="limit to platform slug(s)")
     ap.add_argument("--query", action="append", help="search term(s); default = watch-list")
     ap.add_argument("--pages", type=int, default=3)

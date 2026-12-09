@@ -24,7 +24,7 @@ from ..models import Category, Platform, PriceHistory, Product, ProductPrice, Sc
 from .base import AdapterError, BlockedError, NotPermittedError, PlatformAdapter, RawListing
 from .matching import Candidate, best_match, match_key
 
-log = logging.getLogger("quickkart.scraper")
+log = logging.getLogger("jaldilo.scraper")
 _run_lock = threading.Lock()  # never run two pipelines at once (scheduler + manual trigger)
 
 DISCOVERY_QUERIES = ["milk", "atta", "salt", "oil", "noodles", "butter", "bread", "biscuits",

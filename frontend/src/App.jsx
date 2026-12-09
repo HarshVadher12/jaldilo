@@ -13,7 +13,7 @@ function Nav() {
   const { count } = useCart()
   return (
     <header className="nav">
-      <Link to="/" className="logo">⚡ Quick<span>Kart</span></Link>
+      <Link to="/" className="logo">⚡ Jaldi<span>Lo</span></Link>
       <nav className="nav-links">
         <NavLink to="/" end>Compare prices</NavLink>
         <NavLink to="/shop">Marketplace</NavLink>
@@ -59,7 +59,7 @@ export default function App() {
           <Route path="*" element={<div className="page"><Empty icon="🧭" title="Page not found"><Link className="link" to="/">Go home</Link></Empty></div>} />
         </Routes>
       </main>
-      <footer className="foot muted tiny">QuickKart · price data refreshed by a scheduled pipeline; marketplace payments are simulated.</footer>
+      <footer className="foot muted tiny">JaldiLo · price data refreshed by a scheduled pipeline; marketplace payments are simulated.</footer>
     </>
   )
 }

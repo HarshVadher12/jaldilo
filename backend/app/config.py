@@ -11,12 +11,12 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
 
-    app_name: str = "QuickKart"
+    app_name: str = "JaldiLo"
     environment: str = "development"
 
     # SQLite for zero-setup local runs; set to a postgres URL in production, e.g.
-    # postgresql+psycopg://user:pass@localhost:5432/quickkart (or a Supabase URL)
-    database_url: str = "sqlite:///./quickkart.db"
+    # postgresql+psycopg://user:pass@localhost:5432/jaldilo (or a Supabase URL)
+    database_url: str = "sqlite:///./jaldilo.db"
 
     jwt_secret: str = "change-me-in-production"
     jwt_algorithm: str = "HS256"

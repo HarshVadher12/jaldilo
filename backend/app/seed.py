@@ -79,7 +79,7 @@ def run() -> None:
     for name, slug, url, color in PLATFORMS:
         db.add(Platform(name=name, slug=slug, base_url=url, brand_color=color))
 
-    db.add(User(email="admin@quickkart.dev", full_name="Platform Admin",
+    db.add(User(email="admin@jaldilo.dev", full_name="Platform Admin",
                 password_hash=hash_password("Admin@123"), role=Role.admin))
     priya = User(email="priya@example.com", full_name="Priya Sharma",
                  password_hash=hash_password("Customer@123"), role=Role.customer)
@@ -138,7 +138,7 @@ def run() -> None:
     print(f"  orders: {db.query(Order).filter(Order.parent_id.is_(None)).count()} "
           f"(db: {settings.database_url})")
     db.close()
-    print("Seed complete. Logins: admin@quickkart.dev/Admin@123 · priya@example.com/Customer@123 · "
+    print("Seed complete. Logins: admin@jaldilo.dev/Admin@123 · priya@example.com/Customer@123 · "
           "ravi@freshmart.in/Vendor@123 · anita@greenbasket.in/Vendor@123 · suresh@desikirana.in/Vendor@123 (pending)")
 
 

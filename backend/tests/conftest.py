@@ -30,7 +30,7 @@ def login(client, email, password):
 
 @pytest.fixture()
 def admin(client):
-    return login(client, "admin@quickkart.dev", "Admin@123")
+    return login(client, "admin@jaldilo.dev", "Admin@123")
 
 
 @pytest.fixture()

@@ -16,7 +16,7 @@ import requests
 
 from .base import AdapterError, BlockedError, NotPermittedError
 
-USER_AGENT = "QuickKartPriceBot/1.0 (+https://github.com/HarshVadher12/quickkart; contact via repo)"
+USER_AGENT = "JaldiLoPriceBot/1.0 (+https://github.com/HarshVadher12/jaldilo; contact via repo)"
 CHALLENGE_MARKERS = ("cf-challenge", "captcha", "challenge-platform", "are you a robot", "access denied")
 
 

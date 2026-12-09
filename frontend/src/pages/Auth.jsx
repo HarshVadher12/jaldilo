@@ -7,7 +7,7 @@ const HOME = { admin: '/admin', vendor: '/vendor', customer: '/shop' }
 const DEMO = [
   ['Customer', 'priya@example.com', 'Customer@123'],
   ['Vendor', 'ravi@freshmart.in', 'Vendor@123'],
-  ['Admin', 'admin@quickkart.dev', 'Admin@123'],
+  ['Admin', 'admin@jaldilo.dev', 'Admin@123'],
 ]
 
 export function Login() {
@@ -35,7 +35,7 @@ export function Login() {
         <label>Password<input className="input" type="password" required value={form.password} onChange={(e) => setForm({ ...form, password: e.target.value })} /></label>
         <Alert>{error}</Alert>
         <button className="btn btn-primary btn-block" disabled={busy}>{busy ? 'Signing in…' : 'Sign in'}</button>
-        <p className="muted tiny center">New here? <Link className="link" to="/register">Create an account</Link> · <Link className="link" to="/register?as=vendor">Sell on QuickKart</Link></p>
+        <p className="muted tiny center">New here? <Link className="link" to="/register">Create an account</Link> · <Link className="link" to="/register?as=vendor">Sell on JaldiLo</Link></p>
         <div className="demo">
           <div className="tiny muted">Demo accounts</div>
           {DEMO.map(([role, email, pw]) => (
