@@ -1,0 +1,13 @@
+{
+  "_note": "Illustrative shape (hand-written for tests). Amounts in paise, stock as a boolean.",
+  "layout": [
+    {"widgetId": "PRODUCT_GRID", "data": {"resolver": {"data": {"items": [
+      {"productResponse": {"product": {"name": "Amul Taaza Toned Milk Pouch", "brand": "Amul"},
+        "productVariant": {"id": "a1f0", "formattedPacksize": "500 ml"},
+        "sellingPrice": 3200, "mrp": 3400, "outOfStock": false}},
+      {"productResponse": {"product": {"name": "Tata Salt Iodised", "brand": "Tata"},
+        "productVariant": {"id": "b311", "formattedPacksize": "1 kg"},
+        "sellingPrice": 2600, "mrp": 2800, "outOfStock": true}}
+    ]}}}}
+  ]
+}

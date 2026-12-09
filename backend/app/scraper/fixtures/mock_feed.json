@@ -1,0 +1,49 @@
+{
+  "_note": "Demo data. Blinkit/Zepto prices for the first five items are the sample values from the assessment brief; everything else is illustrative. Titles are deliberately worded differently per platform to exercise product matching.",
+  "platforms": {
+    "blinkit":   {"name": "Blinkit",          "base_url": "https://blinkit.com",              "color": "#0C831F"},
+    "zepto":     {"name": "Zepto",            "base_url": "https://www.zeptonow.com",         "color": "#5E1AD5"},
+    "instamart": {"name": "Swiggy Instamart", "base_url": "https://www.swiggy.com/instamart", "color": "#FC8019"}
+  },
+  "listings": {
+    "blinkit": [
+      {"sku": "bk-19512", "brand": "Amul",       "name": "Amul Taaza Toned Fresh Milk",              "unit": "500 ml", "price": 34,  "mrp": 34,  "eta": 10, "category": "dairy milk"},
+      {"sku": "bk-1033",  "brand": "Tata",       "name": "Tata Salt Vacuum Evaporated Iodised Salt", "unit": "1 kg",   "price": 28,  "mrp": 28,  "eta": 10, "category": "staples salt"},
+      {"sku": "bk-4410",  "brand": "Aashirvaad", "name": "Aashirvaad Shudh Chakki Atta",              "unit": "5 kg",   "price": 265, "mrp": 310, "eta": 12, "category": "staples atta flour"},
+      {"sku": "bk-2271",  "brand": "Fortune",    "name": "Fortune Sunlite Refined Sunflower Oil",    "unit": "1 l",    "price": 145, "mrp": 190, "eta": 12, "category": "staples oil"},
+      {"sku": "bk-8820",  "brand": "Maggi",      "name": "Maggi 2-Minute Masala Instant Noodles",    "unit": "70 g",   "price": 14,  "mrp": 14,  "eta": 10, "category": "snacks noodles"},
+      {"sku": "bk-1501",  "brand": "Amul",       "name": "Amul Salted Butter",                       "unit": "100 g",  "price": 58,  "mrp": 60,  "eta": 10, "category": "dairy butter"},
+      {"sku": "bk-3007",  "brand": "Britannia",  "name": "Britannia 100% Whole Wheat Brown Bread",   "unit": "400 g",  "price": 55,  "mrp": 55,  "eta": 11, "category": "bakery bread"},
+      {"sku": "bk-6123",  "brand": "Parle",      "name": "Parle-G Gold Biscuits",                    "unit": "1 kg",   "price": 140, "mrp": 150, "eta": 10, "category": "snacks biscuits"},
+      {"sku": "bk-7350",  "brand": "Surf Excel", "name": "Surf Excel Easy Wash Detergent Powder",    "unit": "1 kg",   "price": 125, "mrp": 140, "eta": 13, "category": "household detergent"},
+      {"sku": "bk-9001",  "brand": "Coca-Cola",  "name": "Coca-Cola Soft Drink",                     "unit": "750 ml", "price": 40,  "mrp": 40,  "eta": 10, "category": "beverages cold drink"},
+      {"sku": "bk-5520",  "brand": "Eggoz",      "name": "Eggoz Farm Fresh Brown Eggs",              "unit": "6 pcs",  "price": 79,  "mrp": 85,  "eta": 10, "category": "dairy eggs"}
+    ],
+    "zepto": [
+      {"sku": "zp-a1f0",  "brand": "Amul",       "name": "Amul Taaza Toned Milk Pouch",              "unit": "500ml",  "price": 32,  "mrp": 34,  "eta": 8,  "category": "dairy milk"},
+      {"sku": "zp-b311",  "brand": "Tata",       "name": "Tata Salt Iodised",                        "unit": "1kg",    "price": 26,  "mrp": 28,  "eta": 8,  "category": "staples salt"},
+      {"sku": "zp-c902",  "brand": "Aashirvaad", "name": "Aashirvaad Atta - Shudh Chakki",            "unit": "5kg",    "price": 259, "mrp": 310, "eta": 9,  "category": "staples atta flour"},
+      {"sku": "zp-d118",  "brand": "Fortune",    "name": "Fortune Sunlite Sunflower Refined Oil Pouch","unit": "1 L",   "price": 149, "mrp": 190, "eta": 9,  "category": "staples oil"},
+      {"sku": "zp-e773",  "brand": "Maggi",      "name": "Nestle Maggi Masala Noodles",              "unit": "70 g",   "price": 15,  "mrp": 15,  "eta": 8,  "category": "snacks noodles"},
+      {"sku": "zp-f402",  "brand": "Amul",       "name": "Amul Butter - Pasteurised, Salted",        "unit": "100 g",  "price": 56,  "mrp": 60,  "eta": 8,  "category": "dairy butter"},
+      {"sku": "zp-g655",  "brand": "Britannia",  "name": "Britannia Brown Bread Whole Wheat",        "unit": "400 g",  "price": 52,  "mrp": 55,  "eta": 9,  "category": "bakery bread"},
+      {"sku": "zp-h290",  "brand": "Parle",      "name": "Parle G Gold Glucose Biscuits",            "unit": "1 kg",   "price": 135, "mrp": 150, "eta": 8,  "category": "snacks biscuits"},
+      {"sku": "zp-i834",  "brand": "Surf Excel", "name": "Surf Excel Easy Wash Detergent Powder",    "unit": "1 kg",   "price": 129, "mrp": 140, "eta": 10, "category": "household detergent"},
+      {"sku": "zp-j117",  "brand": "Coca-Cola",  "name": "Coca Cola Original Taste Soft Drink",      "unit": "750 ml", "price": 38,  "mrp": 40,  "eta": 8,  "category": "beverages cold drink", "in_stock": false},
+      {"sku": "zp-k560",  "brand": "Eggoz",      "name": "Eggoz Nutrition Brown Eggs",               "unit": "6 pieces","price": 75, "mrp": 85,  "eta": 8,  "category": "dairy eggs"}
+    ],
+    "instamart": [
+      {"sku": "im-30112", "brand": "Amul",       "name": "Amul Taaza Homogenised Toned Milk",        "unit": "0.5 L",  "price": 33,  "mrp": 34,  "eta": 15, "category": "dairy milk"},
+      {"sku": "im-30458", "brand": "Tata",       "name": "Tata Salt",                                "unit": "1 kg",   "price": 28,  "mrp": 28,  "eta": 15, "category": "staples salt", "in_stock": false},
+      {"sku": "im-31020", "brand": "Aashirvaad", "name": "Aashirvaad Shudh Chakki Whole Wheat Atta",               "unit": "5 kg",   "price": 262, "mrp": 310, "eta": 16, "category": "staples atta flour"},
+      {"sku": "im-31337", "brand": "Fortune",    "name": "Fortune Sunlite Refined Sunflower Oil",    "unit": "1 litre","price": 152, "mrp": 190, "eta": 16, "category": "staples oil", "in_stock": false},
+      {"sku": "im-32001", "brand": "Maggi",      "name": "Maggi Masala 2 Minute Noodles",            "unit": "70 g",   "price": 14,  "mrp": 14,  "eta": 15, "category": "snacks noodles"},
+      {"sku": "im-32510", "brand": "Amul",       "name": "Amul Pasteurised Butter",                  "unit": "100 g",  "price": 58,  "mrp": 60,  "eta": 15, "category": "dairy butter"},
+      {"sku": "im-33480", "brand": "Parle",      "name": "Parle-G Gold Biscuit",                     "unit": "1 kg",   "price": 138, "mrp": 150, "eta": 15, "category": "snacks biscuits"},
+      {"sku": "im-34002", "brand": "Surf Excel", "name": "Surf Excel Easy Wash Detergent Washing Powder","unit": "1 kg", "price": 120, "mrp": 140, "eta": 17, "category": "household detergent"},
+      {"sku": "im-34550", "brand": "Coca-Cola",  "name": "Coca-Cola Soft Drink Bottle",              "unit": "750 ml", "price": 40,  "mrp": 40,  "eta": 15, "category": "beverages cold drink"},
+      {"sku": "im-35090", "brand": "Eggoz",      "name": "Eggoz Brown Eggs",                         "unit": "6 pcs",  "price": 82,  "mrp": 85,  "eta": 15, "category": "dairy eggs"},
+      {"sku": "im-35777", "brand": "Amul",       "name": "Amul Taaza Toned Milk",                    "unit": "1 L",    "price": 68,  "mrp": 68,  "eta": 15, "category": "dairy milk"}
+    ]
+  }
+}

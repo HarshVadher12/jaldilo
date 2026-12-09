@@ -1,0 +1,16 @@
+{
+  "_note": "Illustrative shape of a widget-layout search response (hand-written for tests, not a captured response). Products sit several levels deep inside layout snippets.",
+  "response": {
+    "snippets": [
+      {"widget_type": "banner", "data": {"title": {"text": "Fresh deals"}}},
+      {"widget_type": "product_card", "data": {
+        "product_id": 19512, "name": {"text": "Amul Taaza Toned Fresh Milk"}, "brand": "Amul",
+        "unit": "500 ml", "price": 34, "mrp": 34, "inventory": 12,
+        "image_url": "https://cdn.example.com/blinkit/19512.png", "slug": "amul-taaza-toned-fresh-milk/prid/19512"}},
+      {"widget_type": "product_card", "data": {
+        "product_id": 2271, "name": {"text": "Fortune Sunlite Refined Sunflower Oil"}, "brand": "Fortune",
+        "unit": "1 l", "price": "₹145", "mrp": "₹190", "inventory": 0}}
+    ],
+    "pagination": {"next_url": "/v6/search?q=milk&offset=24"}
+  }
+}
