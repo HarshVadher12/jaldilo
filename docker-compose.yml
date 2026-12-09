@@ -1,0 +1,26 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: quickkart
+      POSTGRES_PASSWORD: quickkart
+      POSTGRES_DB: quickkart
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U quickkart"]
+      interval: 5s
+      retries: 10
+  app:
+    build: .
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      DATABASE_URL: postgresql+psycopg://quickkart:quickkart@db:5432/quickkart
+      JWT_SECRET: ${JWT_SECRET:-dev-only-secret}
+      SCRAPE_INTERVAL_MINUTES: "30"
+      MOCK_PRICE_JITTER: "true"
+    ports: ["8000:8000"]
+    command: sh -c "python -m app.seed && uvicorn app.main:app --host 0.0.0.0 --port 8000"
+volumes:
+  pgdata:
